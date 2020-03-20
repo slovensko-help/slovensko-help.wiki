@@ -1,1 +1,3 @@
-Presunuté do [Informácie a projekty](https://github.com/misotrnka/slovensko-help/wiki/Inform%C3%A1cie-a-projekty)
+# Stránka bola presunutá
+
+## [Kliknite tu na zobrazenie novej stránky](https://slovensko.help/)
